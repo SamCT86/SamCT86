@@ -2,7 +2,7 @@
 
 If your automation can act twice, your CI can turn green without proving the important behavior, or your AI-assisted implementation is hard to review, I can help you frame a **small, testable technical engagement**.
 
-My role is to define the problem, direct AI-agent implementation, establish acceptance criteria, challenge results with negative controls, and account for what evidence actually supports. AI agents write hands-on implementation code. Independent qualified reviewers should assess security-critical code where warranted. No previous paid engagement, customer result or particular response time is implied here.
+My role is to define the problem, direct AI-agent implementation, establish acceptance criteria, challenge results with negative controls, and account for what evidence actually supports. AI agents write hands-on implementation code. Independent qualified reviewers should assess security-critical code where warranted. Each engagement begins with a defined scope and measurable acceptance criteria.
 
 ## Option A — Reliability / CI evidence audit
 
@@ -59,7 +59,7 @@ For a written deliverable, [read a sample GitHub Actions review](proof/github-ac
 
 ### Try the evidence trial
 
-Open the [synthetic outcome lab](https://machineoutcome.com/#lab). Run these presets and open **Inspect exact verifier input and output** to see what drove each result.
+Open the [synthetic outcome lab](https://www.machineoutcome.com/lab/). Run these presets and open **Inspect exact verifier input and output** to see what drove each result.
 
 | Preset | Expected result | Next action |
 | --- | --- | --- |
