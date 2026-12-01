@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200" height="340"
+     viewBox="0 0 1200 340"
+     role="img"
+     aria-labelledby="title description">
+  <title id="title">Sarmad Tawfeek</title>
+  <desc id="description">
+    Founder and AI-native product and systems builder.
+  </desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1">
+      <stop stop-color="#0B1418"/>
+      <stop offset="1" stop-color="#16392F"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="340" rx="18"
+        fill="url(#background)"/>
+  <g fill="none" stroke="#82B5A0" opacity=".22">
+    <path d="M670 0Q650 130 960 150T1250 340"/>
+    <path d="M715 0Q690 120 990 140T1290 340"/>
+    <path d="M760 0Q730 110 1020 130T1330 340"/>
+    <path d="M805 0Q770 100 1050 120T1370 340"/>
+    <path d="M850 0Q810 90 1080 110T1410 340"/>
+    <circle cx="1000" cy="170" r="95"/>
+    <circle cx="1000" cy="170" r="128"/>
+  </g>
+  <g fill="#B6FF59">
+    <circle cx="1000" cy="170" r="7"/>
+    <circle cx="920" cy="119" r="4"/>
+    <circle cx="1080" cy="224" r="4"/>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="58" y="65" font-size="17"
+          letter-spacing="4" fill="#9EC5AD">
+      BUILDING WHAT MATTERS
+    </text>
+    <text x="54" y="144" font-size="58"
+          font-weight="700" fill="#F4F7F2">
+      Sarmad Tawfeek
+    </text>
+    <text x="58" y="195" font-size="25"
+          fill="#B6FF59">
+      Founder · AI-Native Systems Builder
+    </text>
+    <text x="58" y="248" font-size="21"
+          fill="#C5D8CD">
+      Intelligent products. Verifiable outcomes.
+    </text>
+    <text x="58" y="298" font-size="17"
+          fill="#9EC5AD">
+      MACHINEOUTCOME  /  PRICEBRIEFS
+    </text>
+  </g>
+</svg>
